@@ -1,9 +1,7 @@
-The Wordpress admin console for the Generate website is available at [https://web.northeastern.edu/generate/](https://web.northeastern.edu/generate/).
+# Wordpress Access
 
-## Uploading a theme
+## Getting In
 
-To upload a theme, go to the "Appearance" tab on the left (looks like a paintbrush) and click on "Themes" in the submenu that pops up.
+The passwords for the Generate Wordpress admin console are in the Management Google Drive. If you need access, please contact someone on management (likely the Software Director) to have them add you as a user. 
 
-At the top of the Themes page there is an "Add New" button. Once you click this, you're brought to "Add Themes". On this page, click "Upload Theme" and then "Choose File". Pick the theme zip file you want to upload in the file picker, and then click "Install Now".
-
-If the theme installation was successful, Wordpress should give you the option to preview the theme or immediately activate it. You should preview the theme before activating it to ensure that nothing is broken.
+They can do this by logging into the [admin console](https://web.northeastern.edu/generate/wp-admin/) and navigating to the **Users** section, then granting you access. You will need administrator access to change the theme. 
