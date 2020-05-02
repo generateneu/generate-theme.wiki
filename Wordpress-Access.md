@@ -1,5 +1,3 @@
-# Wordpress Access
-
 ## Getting In
 
 The passwords for the Generate Wordpress admin console are in the Generate Management Google Drive. If you need access, please contact someone on management (likely the Software Director) to have them add you as a user. 
