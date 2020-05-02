@@ -1,0 +1,1 @@
+The Wordpress admin console for the Generate website is available at [https://web.northeastern.edu/generate/](https://web.northeastern.edu/generate/).
