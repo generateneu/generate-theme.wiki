@@ -7,18 +7,15 @@
 
 ## Setup
 
-1. [Install Docker](#installing-docker)
-1. `git clone git@github.com:Scout-NU/wordpress-timber-starter.git my-project`
-1. `cd my-project`
+1. `git clone git@github.com:generateneu/generate-theme.git generate-theme`
+1. `cd generate-theme`
 1. `yarn install`
-1. If using the rsync deploy script, update deploy destination and site url in [deploy.sh](/bin/desploy.sh)
-1. Search the entire project for `CHANGE_THIS`, you'll find places to change your MySQL password, database name, theme name, project name, and author name. Replace all of these with the relevant information.
-1. You should be all set!
+1. [Set up docker](#setting-up-docker)
 
-### Installing Docker
+### Setting up Docker
 
 1. Install [Docker](https://docs.docker.com/docker-for-mac/install/) and open it. Once you open it for the first time it should automatically show up in the menu bar. Docker is super lightweight so you can just leave the app open in the background
-1. In your terminal inside of the `my-project` directory, run `docker-compose up -d`
+1. In your terminal inside of the `generate-theme` directory, run `docker-compose up -d`
 1. The first time you do this it'll take a bit because it has to download the MySQL and Wordpress files for the first time
 1. On subsequent runs, just run `docker-compose stop` to stop the servers and `docker-compose start` to start them again.
 1. This starts Docker in detached mode (`-d`). To kill the process run `docker-compose down`. **This will remove persisted data. Only do this when you're cleaning up a project.**
@@ -37,6 +34,8 @@ In order to see the theme you have to run `gulp build` first then `gulp watch`, 
 `gulp watch`: Runs the gulp task that watches your files and automatically reloads your browser
 
 `gulp watch` should automatically open `localhost:3000` in your browser. Follow the steps to set up Wordpress there
+
+`gulp zip`: will build a production version of the theme and compress it into a zip file for use with Wordpress
 
 ### How It Works
 
